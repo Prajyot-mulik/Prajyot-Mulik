@@ -16,11 +16,9 @@
 
 ## About Me
 
-- Building production AI systems at **Genpact** — multi-agent platforms for enterprise data modeling and database migration
-- Cut a 4–5 week manual migration assessment process down to **a few hours** using a 5-agent AI pipeline
+- Building production AI systems  — multi-agent platforms for enterprise data modeling and database migration
 - Deep focus on **Agentic AI**, **RAG/GraphRAG**, and **Knowledge Graphs** for enterprise-scale problems
-- Currently exploring MCP (Model Context Protocol) and fast inference (Groq) for low-latency agent pipelines
-- Open to **Senior GenAI / Agentic AI Engineer** roles
+- Expert in MCP (Model Context Protocol) and fast inference (Groq) for low-latency agent pipelines
 
 <br>
 
@@ -49,16 +47,6 @@
 
 <br>
 
-## Featured Projects
-
-| Project | What it does |
-|---|---|
-| **AI-Powered Migration Assessment Platform** | 5-agent system (FastAPI + LangGraph + Claude) that automates database migration discovery, effort estimation, and risk assessment — cuts a 4–5 week manual process to a few hours |
-| **GDataverse — Multi-Agent Data Modeling** | CrewAI + Azure OpenAI + LangChain pipeline that converts business requirements into conceptual/logical/physical data models, UML diagrams, and production-ready DDL scripts |
-| **Enterprise Data Relationship Discovery AI** | GraphRAG + Neo4j + Text-to-SQL system that automatically discovers hidden relationships across thousands of undocumented enterprise tables |
-| **Personal AI Portfolio** | A living showcase of production-grade agentic AI projects, architecture breakdowns, and technical writing |
-
-<br>
 
 ## GitHub Activity
 
